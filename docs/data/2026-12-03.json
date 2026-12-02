@@ -1,0 +1,761 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:19:49.748509+08:00",
+  "summary": "# 每日彙整報告\n\n## 📰 今日重點摘要\n1. 比特幣價格跌破6萬美元，市場情緒轉為極度恐懼，並引發投資者關注美聯儲即將加息的影響。\n2. GoMining以700萬美元收購德州首個全資擁有的比特幣礦場，顯示礦業界的擴張動向。\n3. 幣安CEO鄧肯因63億美元北韓黑客事件道歉，並表示安全基金的時間表尚未確定。\n4. Alpaca獲得FINRA批准，將開始保管和清算代幣化股票，可能為市場帶來新的機會。\n5. 市場專家預測比特幣在2027年可能交易於60,000至90,000美元之間，但存在復甦障礙。\n\n## 📊 市場概況\n今日加密貨幣市場整體氛圍疲弱，主要數位貨幣普遍下跌。比特幣（BTC）目前報價59381美元，24小時內下跌2.25%。以太坊（ETH）也未能幸免，報價1661.76美元，跌幅為1.61%。其他幣種如SOL和BNB同樣表現不佳，市場普遍感受到賣壓，技術指標顯示市場需求不足，可能進一步影響投資者信心。\n\n## 🔍 技術分析解讀\n根據技術指標，比特幣和以太坊的相對強弱指數（RSI）分別為28.13和29.92，均顯示超賣狀態，可能預示著短期內的反彈潛力。然而，均線指標仍顯示空頭趨勢，市場缺乏有力的支撐。其他幣種如SOL和XRP的RSI均落於30以下，也顯示出相似的超賣情況，表明市場仍需謹慎觀望。\n\n## 😱 市場情緒\n目前恐懼貪婪指數為12，顯示出市場處於極度恐懼階段。這種情緒反映了投資者對於價格下跌的擔憂，並可能導致更多的拋售行為。社群情緒普遍悲觀，許多投資者對未來行情表示懷疑，這可能抑制市場的回升動力。\n\n## ⚠️ 風險提醒\n隨著市場情緒的極度恐懼，投資者需謹慎對待目前的市場動態。比特幣和以太坊等主要幣種的價格持續下跌，可能會導致資本進一步流出，加重市場的波動風險。此外，近期黑客事件及監管不確定性也為市場增添了更多的隱憂，建議投資者保持警惕，控制風險。\n\n## 🎯 今日觀察重點\n今日需特別關注比特幣和以太坊的價格走勢，是否會在當前超賣狀態下出現反彈。還有，監管動態及市場新聞對於投資者心理的影響，尤其是幣安的安全事件及其後續影響。此外，Alpaca的FINRA批准將可能引起市場的關注，值得持續追蹤其後續發展。",
+  "news": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+      "link": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-02T17:10:07+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ902DY3315HS8CC83CSN9/article-covers-153214-bitcoin-classic-uptober-bulls-defend-60k-btc-price-1280x853.webp\" /></p><p>Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.</p>",
+      "title_zh": "比特幣跌破6萬美元，Nvidia晶片爭議影響股市",
+      "summary_zh": "比特幣價格再次下滑，主要受到Nvidia晶片爭議的影響，導致股市波動。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million",
+      "link": "https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514",
+      "published": "2026-12-02T17:10:01+00:00",
+      "summary": "GoMining paid $7M for the 17 MW Caprock Bitcoin mining site in Reeves County, Texas. It's the firm's first wholly owned U.S. facility.",
+      "title_zh": "GoMining以700萬美元收購德州首個全資擁有的比特幣礦場",
+      "summary_zh": "GoMining在德克薩斯州以700萬美元收購了其首個全資擁有的比特幣礦場，擴大其業務版圖。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+      "link": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
+      "published": "2026-12-02T17:06:03+00:00",
+      "summary": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet.",
+      "title_zh": "比特幣跌破6萬美元，極度恐懼持續，美聯儲加息在即",
+      "summary_zh": "比特幣價格因市場恐懼情緒持續而下滑，並且美聯儲加息的預期也加劇了不安。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+      "link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+      "published": "2026-12-02T16:54:36+00:00",
+      "summary": "",
+      "title_zh": "幣安CEO鄧肯為63億美元北韓黑客事件道歉，安全基金時間表未定",
+      "summary_zh": "幣安CEO鄧肯對北韓黑客事件表示歉意，但未確定安全基金的具體時間表。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510",
+      "published": "2026-12-02T16:50:18+00:00",
+      "summary": "Alpaca won FINRA approval to custody and clear digital asset securities, holding tokenized stocks and underlying shares for broker partners.",
+      "title_zh": "Alpaca獲得FINRA批准，開始保管和清算代幣化股票",
+      "summary_zh": "Alpaca獲得美國金融業監管局的批准，將開始提供代幣化股票的保管和清算服務。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
+      "link": "https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines",
+      "published": "2026-12-02T16:41:10+00:00",
+      "summary": "Amateur vibe coders have GTA 6 running on PC, but only on top-end rigs. Developers say real optimization could take much longer.",
+      "title_zh": "為何GTA 6的非官方PC移植僅在高端機型上運行良好",
+      "summary_zh": "GTA 6的非官方PC移植版本在高端機型上表現良好，因為其性能需求較高。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "published": "2026-12-02T16:00:00+00:00",
+      "summary": "",
+      "title_zh": "加密貨幣長短期：穩定幣供應持平，但支付量上升45%",
+      "summary_zh": "儘管穩定幣的供應量保持不變，但支付交易量卻上升了45%，顯示市場活躍度增加。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+      "link": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+      "published": "2026-12-02T15:52:58+00:00",
+      "summary": "",
+      "title_zh": "美元穩定幣在歐盟領先，三分之二的MiCA許可穩定幣處於不活躍狀態：EBA",
+      "summary_zh": "根據歐洲銀行管理局的報告，美元穩定幣在歐盟市場中佔主導地位，但大部分MiCA許可的穩定幣並不活躍。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+      "link": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+      "published": "2026-12-02T15:36:49+00:00",
+      "summary": "",
+      "title_zh": "SBI支持的B2C2獲得紐約加密貨幣許可，擴展華爾街業務",
+      "summary_zh": "B2C2在SBI的支持下獲得紐約的加密貨幣許可，計劃在華爾街進一步擴展業務。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Bitmine Chairman Tom Lee makes first open-market BMNR buy in 16 months",
+      "link": "https://www.theblock.co/news/markets/2026-12-02-bitmine-tom-lee-first-open-market-bmnr-buy-16-months-449036",
+      "published": "2026-12-02T15:21:15+00:00",
+      "summary": "Tom Lee, cofounder of Fundstrat and chairman of Bitmine, now holds roughly $10.3 million worth of BMNR common stock.",
+      "title_zh": "Bitmine主席Tom Lee在16個月內首次進行BMNR公開市場購買",
+      "summary_zh": "Bitmine主席Tom Lee在16個月後首次進行BMNR的公開市場購買，顯示對公司未來的信心。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+      "link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-02T15:00:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TT04NRQW5ZT4N0NKF93CJB/thorchain-auction.png\" /></p><p>Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford.</",
+      "title_zh": "獨家：THORChain 如何在15億美元的Bybit駭客事件後重新開放以太坊交易",
+      "summary_zh": "THORChain在遭受重大駭客攻擊後，成功恢復以太坊交易，為市場帶來信心。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-fbi-warns-fake-european-vcs-are-targeting-us-startups-in-crypto-theft-scheme-449026",
+      "published": "2026-12-02T14:55:14+00:00",
+      "summary": "The FBI warned that fake European venture capitalists are stealing cryptocurrency from U.S. startups through purported investment deals.",
+      "title_zh": "FBI警告假冒歐洲風投針對美國初創企業進行加密盜竊計劃",
+      "summary_zh": "FBI發出警告，假冒的歐洲風投正針對美國的加密初創企業進行詐騙。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "NFTs and Gaming Explained",
+      "link": "https://www.theblock.co/learn/campus/nfts-and-gaming-explained-445490",
+      "published": "2026-12-02T14:43:45+00:00",
+      "summary": "NFTs and Gaming 101 explains what NFTs are and how they work, from non-fungibility and token standards like ERC-721 and ERC-1155 to marketplaces, metadata, royalties, soulbound tokens, and how NFTs power in-game items and Web3 game economies.",
+      "title_zh": "NFT和遊戲解釋",
+      "summary_zh": "本文深入探討NFT和遊戲的關聯及其在數位經濟中的重要性。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "StoneX raises Hut 8 price target to $183 on $7.2 billion AI data center lease",
+      "link": "https://www.theblock.co/news/business/2026-12-02-stonex-raises-hut-8-price-target-183-on-7-2-billion-ai-data-center-lease-449025",
+      "published": "2026-12-02T14:42:53+00:00",
+      "summary": "StoneX raised Hut 8's target to $183, citing a $7.2 billion AI deal and a favorable American Bitcoin transaction.",
+      "title_zh": "StoneX將Hut 8的目標價格上調至183美元，基於72億美元的AI數據中心租約",
+      "summary_zh": "StoneX因Hut 8的AI數據中心租約，將其目標價格上調，顯示市場對AI的信心。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Why crypto companies are rushing to get national bank status",
+      "link": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
+      "published": "2026-12-02T14:00:00+00:00",
+      "summary": "",
+      "title_zh": "為何加密公司急於獲得國家銀行地位",
+      "summary_zh": "許多加密公司希望獲得國家銀行地位，以增強合法性和擴展業務範圍。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
+      "link": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+      "published": "2026-12-02T14:00:00+00:00",
+      "summary": "",
+      "title_zh": "Alpaca的FINRA批准可能為數百家經紀商和金融科技公司帶來代幣化股票",
+      "summary_zh": "Alpaca獲得FINRA批准，預示著代幣化股票將進一步普及於金融市場。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-02T13:50:25+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
+      "title_zh": "今天加密貨幣市場發生了什麼",
+      "summary_zh": "本文回顧了今天加密貨幣市場的重要事件和動態。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
+      "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+      "published": "2026-12-02T13:45:23+00:00",
+      "summary": "",
+      "title_zh": "與特朗普相關的USD1管理者將2800萬美元轉出Binance駭客錢包",
+      "summary_zh": "USD1的管理者將大筆資金轉出駭客錢包，可能引發市場關注。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Bitcoin could trade between $60,000 and $90,000 in 2027, CoinShares says, as analysts flag recovery hurdles",
+      "link": "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016",
+      "published": "2026-12-02T13:43:27+00:00",
+      "summary": "CoinShares expects bitcoin to stay broadly within the $60,000 to $90,000 range in 2027 until inflation falls.",
+      "title_zh": "CoinShares表示，比特幣在2027年可能在60,000至90,000美元之間交易，分析師指出復甦障礙",
+      "summary_zh": "CoinShares預測比特幣未來交易範圍，並警告潛在的市場復甦挑戰。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
+      "link": "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
+      "published": "2026-12-02T13:33:23+00:00",
+      "summary": "Both companies are opting to go open-source, with Amazon focused on agentic coding and Google focused on curing cancer.",
+      "title_zh": "早安快訊：亞馬遜和谷歌同一天發布開源前沿AI",
+      "summary_zh": "亞馬遜與谷歌同步推出開源AI技術，顯示科技巨頭在AI領域的競爭加劇。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
+      "link": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-02T13:30:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PA5NQAN1A2KPNYDA486AAH/brian-jung-trade-secrets.png\" /></p><p>Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.</p>",
+      "title_zh": "比特幣剛觸及再次做多的價格水平：Kaizen的Brian Jung",
+      "summary_zh": "Kaizen的Brian Jung表示，比特幣價格已達到適合做多的水平，市場前景看好。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
+      "link": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
+      "published": "2026-12-02T13:09:40+00:00",
+      "summary": "",
+      "title_zh": "即時更新：比特幣持穩於6萬美元附近，利率回升",
+      "summary_zh": "比特幣價格穩定在6萬美元附近，隨著利率上升，市場動態持續變化。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
+      "link": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-02T12:38:26+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"At least a fifth of French adults have dabbled in crypto assets, AMF finds\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V8QN9SVF1QSHF66E6KZ014/france-crypto-blockchain.jpg\" /></p><p>Current crypto ownership in France has risen to 12%, while nearly a quarter of owners report falling victim to fraud, according to the AMF.</p>",
+      "title_zh": "法國至少五分之一的成年人曾接觸加密資產，AMF發現",
+      "summary_zh": "根據法國金融市場管理局的調查，五分之一的成年人對加密資產有所涉獵。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
+      "published": "2026-12-02T12:33:53+00:00",
+      "summary": "",
+      "title_zh": "比特幣受挫，美國10年期收益率突破5%，納斯達克和Nvidia穩定",
+      "summary_zh": "隨著美國10年期收益率上升，比特幣市場受到壓力，但納斯達克和Nvidia表現穩定。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Dutch cop jailed for stealing crypto using police records",
+      "link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-02T12:13:07+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Dutch cop jailed for stealing crypto using police records\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V9T6YZMP247QF504SAMC10/laundry-washing-crypto-aml-cops-regulation-crime.jpg\" /></p><p>The former military police officer used recovery phrases found in police records to steal more than 6,000 euros from a traveler’s wallets.</p>",
+      "title_zh": "荷蘭警察因利用警察記錄盜竊加密貨幣被判入獄",
+      "summary_zh": "一名荷蘭警察因利用職務之便盜取加密貨幣而被判刑，案件引發社會關注。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
+      "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
+      "published": "2026-12-02T12:09:21+00:00",
+      "summary": "",
+      "title_zh": "俄羅斯主要證券交易所首日僅記錄50筆加密交易",
+      "summary_zh": "俄羅斯最大的證券交易所首日僅有50筆加密貨幣交易，顯示市場活躍度不足。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
+      "link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+      "published": "2026-12-02T11:56:48+00:00",
+      "summary": "Scammers posing as venture capitalists spend months negotiating deals, then ask founders in Europe to prove they hold crypto, the FBI said.",
+      "title_zh": "FBI警告假冒歐洲風投吸引美國初創企業進入加密詐騙",
+      "summary_zh": "FBI發出警告，假冒的歐洲風投正在誘騙美國初創企業參與加密詐騙活動。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+      "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+      "published": "2026-12-02T11:45:51+00:00",
+      "summary": "",
+      "title_zh": "比特幣現貨ETF資金流出連續10天，價格反彈消退",
+      "summary_zh": "比特幣現貨ETF的資金流出已持續10天，顯示市場對價格反彈的信心減弱。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
+      "link": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
+      "published": "2026-12-02T11:22:38+00:00",
+      "summary": "",
+      "title_zh": "亞馬遜推出免費編程AI工具Ergo，挑戰其支持的Anthropic",
+      "summary_zh": "亞馬遜推出新的免費編程AI工具Ergo，旨在與其支持的公司Anthropic競爭。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+      "link": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-02T11:05:55+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V37YN9PM76S641XK17PM3E/hi-what-is-segwit-explained2-960x640.webp\" /></p><p>Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.</p>",
+      "title_zh": "根據CryptoQuant數據，比特幣現貨交易量在11月激增至46%",
+      "summary_zh": "CryptoQuant的數據顯示，比特幣現貨交易量在11月大幅增長，達到46%。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
+      "link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+      "published": "2026-12-02T10:53:15+00:00",
+      "summary": "Jonathan Gould said the regulator would examine the Trump-linked stablecoin's slide to $0.94, as lawmakers also questioned its bank charter.",
+      "title_zh": "OCC將調查World Liberty的USD1脫鉤，監察長告訴國會",
+      "summary_zh": "美國貨幣監理署將對World Liberty的穩定幣USD1脫鉤進行調查，監察長在國會上表示此事的重要性。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+      "published": "2026-12-02T10:37:26+00:00",
+      "summary": "Travis Hill urged lawmakers to amend the GENIUS Act to clarify how the FDIC would handle failed uninsured banks issuing payment stablecoins.",
+      "title_zh": "FDIC主席表示保險基金不應涵蓋無保險穩定幣發行銀行的失敗",
+      "summary_zh": "聯邦存款保險公司主席指出，無保險的穩定幣發行銀行失敗不應由保險基金承擔損失。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+      "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-02T10:32:23+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Trump-backed World Liberty faces OCC review over USD1 depeg\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TYXMZEPKM8C6KMMG8YBNJV/trump-and-stablecoin-coming-through.jpg\" /></p><p>The OCC plans to review Trump family-backed World Liberty Financial’s USD1 depeg as the company seeks to take over stablecoin issuance from BitGo.</p>",
+      "title_zh": "特朗普支持的World Liberty面臨OCC對USD1脫鉤的審查",
+      "summary_zh": "World Liberty因其穩定幣USD1脫鉤問題，受到美國貨幣監理署的審查，特朗普曾公開支持該公司。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "New York court adopts Kalshi’s proposal limiting sports prediction markets to users 21 and older",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
+      "published": "2026-12-02T10:21:18+00:00",
+      "summary": "The partial restraining order applies only prospectively and leaves the broader dispute over state regulation of the platform unresolved.",
+      "title_zh": "紐約法院採納Kalshi的提案，限制體育預測市場用戶年齡為21歲及以上",
+      "summary_zh": "紐約法院批准Kalshi的提案，要求參與體育預測市場的用戶必須年滿21歲。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+      "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-02T09:51:47+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg\" /></p><p>Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.</p>",
+      "title_zh": "Fireblocks聲稱量子安全比特幣計算成本減少95%",
+      "summary_zh": "Fireblocks宣稱其量子安全技術使比特幣計算成本大幅降低95%，顯示出技術進步的潛力。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
+      "link": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
+      "published": "2026-12-02T08:51:11+00:00",
+      "summary": "Aron previously criticized Robinhood for listing a tokenized version of AMC's shares and demanded that trading stop.",
+      "title_zh": "‘我不會消失’：AMC首席執行官亞當·阿倫針對Robinhood發出新SEC信件，涉及代幣化股票",
+      "summary_zh": "AMC的CEO亞當·阿倫向Robinhood發送信件，強調代幣化股票的問題，並表達他不會退縮的立場。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+      "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-02T08:32:09+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin ETF outflow streak nears record as holders face 25% losses\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TV78BJCEGM6Y5ZQRGFAVDT/hi-bitcoin-etfs-a-beginners-guide-to-exchange-traded-funds.jpg\" /></p><p>US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.</p>",
+      "title_zh": "比特幣ETF資金流出趨勢接近紀錄，持有者面臨25%的損失",
+      "summary_zh": "比特幣ETF的資金流出持續增加，投資者面臨高達25%的損失，市場情況不容樂觀。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
+      "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
+      "published": "2026-12-02T08:14:35+00:00",
+      "summary": "",
+      "title_zh": "全球第二大永續DEX開放VAR代幣空投註冊",
+      "summary_zh": "全球第二大永續去中心化交易所宣布開放VAR代幣的空投註冊，吸引更多用戶參與。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
+      "link": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
+      "published": "2026-12-02T07:13:47+00:00",
+      "summary": "",
+      "title_zh": "Kalshi將停止接受21歲以下紐約人的體育賭注",
+      "summary_zh": "Kalshi決定不再接受21歲以下的紐約人參與體育賭注，以遵守法律規定。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+      "published": "2026-12-02T07:05:40+00:00",
+      "summary": "USD1's depegging coincided with a sharp decline in WLFI token following concerns surrounding a large WLFI-backed loan on Dolomite.",
+      "title_zh": "美國OCC將檢查World Liberty Financial的USD1穩定幣，因脫鉤和Dolomite問題，監察長Gould表示",
+      "summary_zh": "OCC將針對World Liberty Financial的USD1穩定幣進行檢查，主要關注脫鉤及Dolomite的相關問題。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+      "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+      "published": "2026-12-02T07:03:17+00:00",
+      "summary": "",
+      "title_zh": "幣安透過23,444筆小額比特幣支付向北韓黑客發出法院命令",
+      "summary_zh": "幣安利用小額比特幣支付向北韓黑客發出法律通知，顯示其對抗網絡犯罪的決心。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish",
+      "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+      "published": "2026-12-02T05:16:57+00:00",
+      "summary": "",
+      "title_zh": "對沖基金已拋售比特幣空頭，但這不一定是看漲的信號",
+      "summary_zh": "對沖基金的比特幣空頭拋售可能反映市場的不確定性，並不一定預示著價格上漲。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
+      "published": "2026-12-02T05:11:00+00:00",
+      "summary": "In today's newsletter, bitcoin ETFs see record $6.2 billion in monthly outflows; Fidelity confirms Hyperliquid Fund trust filing; and more.",
+      "title_zh": "比特幣ETF在11月創下62億美元的損失，富達確認Hyperliquid基金信託等消息",
+      "summary_zh": "比特幣ETF在11月遭遇重大損失，富達的Hyperliquid基金信託也引起市場關注。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+      "link": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-02T04:57:34+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"New York judge bars Kalshi from offering sports contracts to under-21s\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RCTBM6ATW5K6885082AJQ4/kalshi.jpg\" /></p><p>The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions.</p>",
+      "title_zh": "紐約法官禁止Kalshi向21歲以下人士提供體育合約",
+      "summary_zh": "紐約法院裁定Kalshi不得向未滿21歲的年輕人提供體育合約，保護青少年免受風險。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+      "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+      "published": "2026-12-02T04:49:30+00:00",
+      "summary": "",
+      "title_zh": "比特幣在6萬美元附近波動，Nvidia的監管影響AI反彈",
+      "summary_zh": "比特幣價格在6萬美元附近震盪，Nvidia的監管問題影響了AI市場的反彈。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+      "link": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+      "published": "2026-12-02T04:39:13+00:00",
+      "summary": "",
+      "title_zh": "Ripple和XRP Ledger驗證者在最後檢查後暫停貸款啟動",
+      "summary_zh": "Ripple和XRP Ledger的驗證者因最後檢查而決定暫停貸款業務的啟動。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next",
+      "link": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
+      "published": "2026-12-02T02:19:17+00:00",
+      "summary": "Paolo Ardoino says the roughly $3 billion Tether has invested is now worth over $20 billion, with AI a priority next year.",
+      "title_zh": "Paolo Ardoino談Tether超過200億美元的投資組合及未來計畫",
+      "summary_zh": "Tether的首席技術官Paolo Ardoino分享了其龐大的投資組合及未來的發展方向。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
+      "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-02T01:42:59+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Amazon enters open-weight AI race with first frontier model, Ergo\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8T632W74DJM1ZHC9JVWEEKZ/hi-will-ai-talent-marketplaces-replace-traditional-employment-models2.jpg\" /></p><p>Amazon is entering an open-weight AI market that is being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba.</p>",
+      "title_zh": "亞馬遜進入開放權重AI競賽，推出首個前沿模型Ergo",
+      "summary_zh": "亞馬遜推出其首個前沿AI模型Ergo，標誌著其在開放權重AI領域的進一步擴展。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-01T23:23:33+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Warren Buffett, billionaire investor and Berkshire icon, dies at 96\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SY3M9X109BKKNTB24XM8S0/buffett2.jpg\" /></p><p>Buffett was a titan of finance and was dubbed the “Oracle of Omaha” for his decades of business success. </p>",
+      "title_zh": "億萬富翁投資者及伯克希爾偶像沃倫·巴菲特去世，享年96歲",
+      "summary_zh": "著名投資者沃倫·巴菲特於96歲時去世，留下了深遠的投資影響和遺產。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
+      "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
+      "published": "2026-12-01T22:36:03+00:00",
+      "summary": "The ChatGPT maker wants AI labs to agree on how far machines can surpass human intelligence and prove they can keep them under control before building even more powerful models.",
+      "title_zh": "OpenAI希望限制AI比人類聰明的程度",
+      "summary_zh": "OpenAI提出限制AI智能超越人類的程度，以確保技術的安全和可控性。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+      "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-01T22:25:41+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SSJN3M09RG3S8SJ9YWDDNX/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-1.jpg\" /></p><p>While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.",
+      "title_zh": "美聯儲的鮑曼警告穩定幣規則可能錯過GENIUS法案的啟動日期",
+      "summary_zh": "美聯儲官員鮑曼表示，穩定幣的監管規則可能無法及時實施，影響GENIUS法案的推行。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+      "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+      "published": "2026-12-01T22:21:42+00:00",
+      "summary": "",
+      "title_zh": "美國參議院委員會批准特朗普的SEC提名，邁向最終確認",
+      "summary_zh": "參議院委員會已通過特朗普提名的證券交易委員會成員，將進一步進行全體投票。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Binance admits delay in firing executive over suspicious transfers",
+      "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-01T22:13:01+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Binance admits delay in firing executive over suspicious transfers\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SQNJ93B8JX1N1EKHDJHYD2/hi-how-binance-plans-to-bring-tokenized-us-stocks-1.jpg\" /></p><p>The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement.</p>",
+      "title_zh": "幣安承認因可疑轉帳延遲解雇高管",
+      "summary_zh": "幣安公司承認，由於涉及可疑資金轉移，解雇相關高管的決策有所延遲。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
+      "link": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+      "published": "2026-12-01T21:46:03+00:00",
+      "summary": "Amazon’s new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3.",
+      "title_zh": "亞馬遜推出Ergo，一個大型開放AI模型，用於代理編程",
+      "summary_zh": "亞馬遜發布了Ergo，一個旨在提升代理編程能力的大型開放式人工智慧模型。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
+      "link": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
+      "published": "2026-12-01T20:57:25+00:00",
+      "summary": "In his first congressional appearance since being ousted and reinstated, the Nvidia CEO testified under oath that he never knowingly gave Alice Huang sensitive information.",
+      "title_zh": "英偉達的黃仁勳告訴國會，他不相信Alice Huang是中國間諜",
+      "summary_zh": "英偉達CEO黃仁勳在國會作證，強調他對Alice Huang的忠誠度表示懷疑。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
+      "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
+      "published": "2026-12-01T20:36:03+00:00",
+      "summary": "José David Roa Santana traded hundreds of thousands of dollars with users sending funds to Tren de Aragua, the New York Times reported, yet Binance kept him on for more than a year after U.S. authorities flagged his account.",
+      "title_zh": "幣安保留了一名與毒品販子有關的資金轉移高管超過一年：NYT",
+      "summary_zh": "根據《紐約時報》，幣安在超過一年內仍然保留了一名涉及毒品資金轉移的高管。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
+      "link": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
+      "published": "2026-12-01T20:32:43+00:00",
+      "summary": "The Senate Banking Committee voted to send President Donald Trump's commissioner picks at the SEC to a full Senate vote.",
+      "title_zh": "參議院小組將特朗普的SEC提名人Johnson和Levine推進至全體投票",
+      "summary_zh": "參議院小組已將特朗普提名的SEC候選人Johnson和Levine推進至全體投票階段。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+      "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-01T20:23:20+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2TJB7047S01XKJY4FWVJGEK/judge-hammer-regulation-cftc-2.jpg\" /></p><p>Two nominees who worked on US crypto legislation could restore bipartisan leadership at the CFTC, but the agency still faces regulatory and staffing challenges.</p>",
+      "title_zh": "新CFTC提名，舊障礙：兩黨領導能否為加密貨幣帶來改變？",
+      "summary_zh": "新任CFTC提名面臨舊有挑戰，兩黨領導是否能為加密貨幣政策帶來突破仍待觀察。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
+      "link": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
+      "published": "2026-12-01T20:16:02+00:00",
+      "summary": "Anthropic's AI found a theoretical attack on post-quantum crypto. But experts aren't worried... for now at least.",
+      "title_zh": "Anthropic找到破解密碼的方法，為何沒有人驚慌？",
+      "summary_zh": "Anthropic的研究顯示出破解密碼的潛力，但業界對此並未表現出過度恐慌。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
+      "published": "2026-12-01T19:38:00+00:00",
+      "summary": "Coinbase says Anthropic's lattice cryptography research tests NIST post-quantum assumptions but poses no practical threat to Bitcoin or Ethereum.",
+      "title_zh": "Coinbase、Bitget等對Anthropic的量子研究做出反應，呼籲加密行業持續測試密碼防禦",
+      "summary_zh": "多家加密貨幣平台對Anthropic的量子研究表示關注，強調持續測試安全防護的重要性。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
+      "link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+      "published": "2026-12-01T19:36:03+00:00",
+      "summary": "Canadian authorities may temporarily shut down public services to patch security vulnerabilities as investigators assess the damage from suspected AI-assisted cyberattacks.",
+      "title_zh": "加拿大偵測到疑似人工智慧驅動的網路攻擊，確認資料被盜",
+      "summary_zh": "加拿大政府網路遭受疑似AI攻擊，並確認有資料被盜取的事件發生。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
+      "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-01T19:26:48+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Cypherpunk brings Zcash mining home with $8M data center deal\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QZ8PA38PE2N6K2QE0N13TT/hi-top-5-biggest-mining-farms-zcash-2.jpg\" /></p><p>The Tennessee facility becomes Cypherpunk’s first wholly owned mining site as the company targets 25% of Zcash’s network hashrate.</p>",
+      "title_zh": "Cypherpunk以800萬美元數據中心交易將Zcash挖礦帶回家",
+      "summary_zh": "Cypherpunk公司以800萬美元的交易建立數據中心，將Zcash挖礦業務帶回本土。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
+      "link": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+      "published": "2026-12-01T18:50:01+00:00",
+      "summary": "Binance's lawyers are using onchain transactions to serve legal notices to get back stolen crypto.",
+      "title_zh": "Binance因與64億美元黑客事件相關的法院命令，清理數千個比特幣地址",
+      "summary_zh": "Binance因應法院命令，對與64億美元黑客事件相關的數千個比特幣地址進行清理。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
+      "link": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
+      "published": "2026-12-01T18:06:51+00:00",
+      "summary": "The chipmaker is preparing a new generation of open AI models designed to compete with leading Chinese alternatives, promising faster performance and lower operating costs for businesses deploying autonomous AI agents.",
+      "title_zh": "Nvidia瞄準前沿人工智慧競賽，推出Nemotron 4開放模型",
+      "summary_zh": "Nvidia推出Nemotron 4開放模型，旨在加強其在前沿人工智慧競賽中的競爭力。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
+      "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-01T17:19:37+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Nvidia CEO faces closed-door congressional panel over China security concerns\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S78PQAHTYMQB8J5TA37HT3/hinew-us-government.png\" /></p><p>Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset.</p>",
+      "title_zh": "Nvidia執行長因中國安全問題面對國會閉門聽證會",
+      "summary_zh": "Nvidia執行長因涉及中國的安全問題，出席國會的閉門聽證會進行說明。"
+    }
+  ],
+  "market": [
+    {
+      "symbol": "BTC",
+      "current_price": 59381,
+      "price_change_24h": -2.24777,
+      "volume_24h": 25395953506,
+      "high_30d": 80442.712147,
+      "low_30d": 58817.925598,
+      "rsi": 28.13,
+      "sma7": 59752.584913,
+      "sma20": 61606.375333,
+      "ema12": 60690.550851,
+      "ema26": 64003.980396,
+      "signal": "RSI超賣 / 均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-02T17:16:56.000Z",
+        "fetched_at": "2026-12-03T01:18:24.389015+08:00"
+      }
+    },
+    {
+      "symbol": "ETH",
+      "current_price": 1661.76,
+      "price_change_24h": -1.61047,
+      "volume_24h": 8564514280,
+      "high_30d": 2423.081897,
+      "low_30d": 1619.509531,
+      "rsi": 29.92,
+      "sma7": 1662.57389,
+      "sma20": 1722.406905,
+      "ema12": 1695.148474,
+      "ema26": 1804.930019,
+      "signal": "RSI超賣 / 均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-02T17:16:56.000Z",
+        "fetched_at": "2026-12-03T01:18:24.389015+08:00"
+      }
+    },
+    {
+      "symbol": "SOL",
+      "current_price": 72.06,
+      "price_change_24h": -1.66972,
+      "volume_24h": 2268075996,
+      "high_30d": 95.513517,
+      "low_30d": 68.757135,
+      "rsi": 36.89,
+      "sma7": 71.615829,
+      "sma20": 71.86725,
+      "ema12": 72.167104,
+      "ema26": 75.422251,
+      "signal": "均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-02T17:16:56.000Z",
+        "fetched_at": "2026-12-03T01:18:24.389015+08:00"
+      }
+    },
+    {
+      "symbol": "BNB",
+      "current_price": 562.36,
+      "price_change_24h": 0.2017,
+      "volume_24h": 768718534,
+      "high_30d": 719.417645,
+      "low_30d": 539.633219,
+      "rsi": 34.26,
+      "sma7": 556.58017,
+      "sma20": 567.864111,
+      "ema12": 563.663604,
+      "ema26": 590.01557,
+      "signal": "均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-02T17:16:56.000Z",
+        "fetched_at": "2026-12-03T01:18:24.389015+08:00"
+      }
+    },
+    {
+      "symbol": "XRP",
+      "current_price": 0.933141,
+      "price_change_24h": -2.05457,
+      "volume_24h": 1640860378,
+      "high_30d": 1.30433,
+      "low_30d": 0.90929,
+      "rsi": 30.88,
+      "sma7": 0.941513,
+      "sma20": 0.946072,
+      "ema12": 0.94748,
+      "ema26": 0.99459,
+      "signal": "均線空頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-02T17:16:56.000Z",
+        "fetched_at": "2026-12-03T01:18:24.389015+08:00"
+      }
+    }
+  ],
+  "signals": {
+    "date": "2026-12-03",
+    "fear_greed": {
+      "value": 12,
+      "classification": "Extreme Fear",
+      "timestamp": "2026-12-02T00:00:00+00:00",
+      "history": [
+        {
+          "value": 12,
+          "classification": "Extreme Fear",
+          "date": "2026-12-02"
+        },
+        {
+          "value": 12,
+          "classification": "Extreme Fear",
+          "date": "2026-12-01"
+        },
+        {
+          "value": 19,
+          "classification": "Extreme Fear",
+          "date": "2026-11-30"
+        },
+        {
+          "value": 11,
+          "classification": "Extreme Fear",
+          "date": "2026-11-29"
+        },
+        {
+          "value": 10,
+          "classification": "Extreme Fear",
+          "date": "2026-11-28"
+        },
+        {
+          "value": 12,
+          "classification": "Extreme Fear",
+          "date": "2026-11-27"
+        },
+        {
+          "value": 11,
+          "classification": "Extreme Fear",
+          "date": "2026-11-26"
+        }
+      ]
+    },
+    "reddit_sentiment": {},
+    "onchain": {},
+    "data_quality": {
+      "fear_greed": {
+        "source": "Alternative.me",
+        "status": "available",
+        "observed_at": "2026-12-02T00:00:00+00:00",
+        "fetched_at": "2026-12-03T01:19:25.398374+08:00"
+      },
+      "reddit_sentiment": {
+        "source": "Reddit",
+        "status": "missing",
+        "observed_at": null,
+        "fetched_at": null
+      },
+      "onchain": {
+        "source": "CoinGecko",
+        "status": "missing",
+        "observed_at": null,
+        "fetched_at": null
+      }
+    }
+  }
+}
