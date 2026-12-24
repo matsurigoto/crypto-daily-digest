@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T10:20:09.640069+08:00",
+  "summary": "# 每日彙整報告\n\n## 📰 今日重點摘要\n1. Evernode 在黑客攻擊後關閉並重新啟動，並警告用戶勿購買其代幣 EVR。\n2. 比特幣價格接近 47,000 美元，受美國通脹數據推高加息預期影響。\n3. SEC 和 CFTC 面臨政治阻力，可能影響加密市場的監管規範。\n4. 阿聯酋投資者在美國調查前退出 49% WLFI 股份，顯示市場的波動性。\n5. 以太坊開發者支持PQ Orbit進行後量子共識升級，提升網絡安全性。\n\n## 📊 市場概況\n今日加密貨幣市場整體氛圍偏向保守，主流幣種如比特幣（BTC）和以太坊（ETH）雖然有小幅上升，但市場仍然受到恐懼情緒的影響。比特幣最新價格為 47,192 美元，並且在24小時內上漲了 0.51%。以太坊的價格則為 1,533.65 美元，增幅為 1.28%。其他幣種如SOL和BNB亦顯示出穩定的增長，但整體市場表現仍受限於外部經濟因素。\n\n## 🔍 技術分析解讀\n從技術指標看，比特幣的相對強弱指數（RSI）為 41.32，顯示出輕微的超賣狀態，而均線信號則顯示多頭趨勢。以太坊的RSI為 49.43，接近中性，顯示出持平的市場動能。其他幣種如SOL和BNB也顯示出多頭信號，但RSI仍未突破50，未來可能面臨阻力。整體來看，雖然短期有上升潛力，但仍需警惕整體市場的回調風險。\n\n## 😱 市場情緒\n目前的恐懼貪婪指數為 13，顯示出極度恐懼的市場情緒。這可能源於近期的黑客攻擊事件及政治因素影響，加密貨幣投資者的信心受到打擊。社群情緒普遍謹慎，投資者對未來市場的波動性表示擔憂，這可能會抑制短期內的投資活動。\n\n## ⚠️ 風險提醒\n近期市場面臨多項風險，包括黑客攻擊、監管不確定性及全球經濟變化。特別是SEC和CFTC的監管動向，可能會影響市場流動性和信心。此外，通脹數據導致的加息預期亦可能進一步打壓市場，投資者應謹慎操作，考慮風險管理。\n\n## 🎯 今日觀察重點\n投資者應關注比特幣和以太坊的價格走勢，特別是在47,000美元的關鍵支撐位。也要留意SEC與CFTC的監管動態，這可能會影響市場的整體情緒。此外，Evernode的情況及其對市場影響的後續發展也值得密切關注。",
+  "news": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-24T01:28:26+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Evernode to shut down and relaunch after hack, warns against buying EVR\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJTDWS015EBRKM2T5WZGG3N/not-like-before-digital-currencies-debut-amid-covid-19.jpg\" /></p><p>Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down. </p>",
+      "title_zh": "Evernode 將在黑客攻擊後關閉並重新啟動，警告勿購買 EVR",
+      "summary_zh": "Evernode 宣布因黑客攻擊將關閉服務，並提醒用戶避免購買其代幣 EVR。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "5 unsettling ways AI could change privacy forever",
+      "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-24T00:20:48+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"5 unsettling ways AI could change privacy forever\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJP3NFGEW67T1NZV0AHBABV/hi-chinese-anonym-bitcoin-mask.jpg\" /></p><p>Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.</p>",
+      "title_zh": "五種令人不安的方式，人工智慧可能永遠改變隱私",
+      "summary_zh": "文章探討人工智慧如何以不同方式影響個人隱私，帶來潛在風險。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+      "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+      "published": "2026-12-23T23:31:02+00:00",
+      "summary": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.",
+      "title_zh": "從 CZ 到加密媽媽：2026 年 The Block 的 10 次精彩訪談",
+      "summary_zh": "回顧 2026 年 The Block 的十次重要訪談，涵蓋加密貨幣界的關鍵人物。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T21:19:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
+      "title_zh": "今天加密貨幣市場發生了什麼",
+      "summary_zh": "報導今天加密貨幣市場的最新動態和重要事件。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+      "link": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+      "published": "2026-12-23T21:12:47+00:00",
+      "summary": "Crypto sanctions hit record levels in 2026 as illicit financial networks are starting to overlap.",
+      "title_zh": "TRM Labs：對受制裁實體的加密資金流入在 2026 年下降 32%，接近 600 億美元",
+      "summary_zh": "根據 TRM Labs 的報告，對受制裁實體的加密資金流入顯著下降。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+      "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+      "published": "2026-12-23T21:01:03+00:00",
+      "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
+      "title_zh": "2026 年以太坊年報：一艘較小的「忒修斯之船」與量子和 AI 威脅競賽",
+      "summary_zh": "2026 年以太坊面臨量子計算和人工智慧的挑戰，競爭愈加激烈。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+      "published": "2026-12-23T20:01:02+00:00",
+      "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
+      "title_zh": "2026 年比特幣年報：戰爭與密碼學威脅嚇壞投資者",
+      "summary_zh": "比特幣在 2026 年受到戰爭和密碼學威脅的影響，令投資者感到不安。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+      "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+      "published": "2026-12-23T19:31:02+00:00",
+      "summary": "Federal agencies overseeing digital assets and prediction markets could soon find themselves on the defensive in 2027.",
+      "title_zh": "SEC 和 CFTC 面臨政治阻力，重塑加密和預測市場的監管",
+      "summary_zh": "隨著加密市場的監管變化，SEC 和 CFTC 遇到越來越多的政治挑戰。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T19:00:13+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto wallet tracker Cielo to shut down five months after trading bot acquisition\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJ1EAV9XZDRVHSKFM1785MA/frustrated-expression.png\" /></p><p>The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.</p>",
+      "title_zh": "加密錢包追蹤器 Cielo 在收購交易機器人五個月後關閉",
+      "summary_zh": "Cielo 宣布將在收購交易機器人後不久關閉，顯示市場挑戰。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T18:08:28+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHXMHPPJE8GRHGXE5GPC3MS/hi-why-the-ukraine-is-one-of-the-most-crypto-friendly-countries-in-the-world.png\" /></p><p>The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ pr",
+      "title_zh": "澤倫斯基簽署法案，規範烏克蘭的加密市場並徵稅利潤",
+      "summary_zh": "烏克蘭總統澤倫斯基簽署新法，旨在規範加密市場並徵收稅款。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T17:40:18+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin trades near $47K as US inflation fuels rate hike expectations\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KK0Y54WJHFMWNR7WW9P8FT/hi-crypto-trading-basics-a-beginners-guide-to-cryptocurrency-order-types1-4.jpg\" /></p><p>Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.</p>",
+      "title_zh": "比特幣交易接近47,000美元，美國通脹推高加息預期",
+      "summary_zh": "隨著美國通脹數據上升，市場對加息的預期增加，比特幣價格接近47,000美元。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Bitcoin’s Attention Vacuum",
+      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+      "published": "2026-12-23T17:27:00+00:00",
+      "summary": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through November, up more than 15-fold year-over-year. However, the composition of trading activity has been increasingly focused on a single product. Combos, the prediction market equivalent of sports betting parlays, have emerged […]",
+      "title_zh": "比特幣的注意力真空",
+      "summary_zh": "比特幣面臨著市場關注度下降的挑戰，投資者對其未來的興趣減弱。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T17:14:51+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"OCC weighs easing stablecoin rules ahead of GENIUS Act rollout\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png\" /></p><p>The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.</p>",
+      "title_zh": "OCC考慮在GENIUS法案推出前放寬穩定幣規則",
+      "summary_zh": "美國貨幣監理署正在評估放寬穩定幣的相關規定，以促進市場發展。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+      "published": "2026-12-23T14:55:49+00:00",
+      "summary": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades.",
+      "title_zh": "以太坊基金會測試AI是否能處理網絡未來升級",
+      "summary_zh": "以太坊基金會正在探索人工智慧在未來網絡升級中的應用潛力。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+      "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+      "published": "2026-12-23T14:34:13+00:00",
+      "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
+      "title_zh": "從螢幕價格到錢包：代幣化股票交換的實際運作",
+      "summary_zh": "這篇文章深入探討代幣化股票交換的過程及其運作機制。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+      "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+      "published": "2026-12-23T13:16:26+00:00",
+      "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
+      "title_zh": "早安分鐘：Claude稱Zcash為'最複雜的密碼學'",
+      "summary_zh": "Claude對Zcash的評價引發了對其技術複雜性的討論，強調其在加密領域的地位。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
+      "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+      "published": "2026-12-23T12:56:21+00:00",
+      "summary": "",
+      "title_zh": "即時更新：比特幣回落至47,000美元，通脹數據指向更多加息",
+      "summary_zh": "比特幣價格因通脹數據影響而回落至47,000美元，市場對加息的擔憂加劇。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+      "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T12:54:54+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"UAE investor exits 49% WLFI stake ahead of US probes: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHD51G8B4CQQQYXSMMBRF6N/united-arab-emirates-map-wlfi-1.jpg\" /></p><p>A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.</p>",
+      "title_zh": "阿聯酋投資者在美國調查前退出49% WLFI股份：報導",
+      "summary_zh": "一名阿聯酋投資者在美國調查即將展開前，選擇退出其49%的WLFI股份。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+      "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+      "published": "2026-12-23T12:40:51+00:00",
+      "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
+      "title_zh": "歡迎來到戰壕：Decrypt和Phantom的新迷因幣情況室",
+      "summary_zh": "Decrypt和Phantom聯手成立新的迷因幣情況室，旨在促進社區互動和創新。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T12:30:44+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ethereum devs back PQ Orbit for post-quantum consensus upgrade\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg\" /></p><p>PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.</p>",
+      "title_zh": "以太坊開發者支持PQ Orbit進行後量子共識升級",
+      "summary_zh": "以太坊開發者正在推動PQ Orbit的實施，以應對未來的量子計算挑戰。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+      "link": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+      "published": "2026-12-23T12:09:01+00:00",
+      "summary": "",
+      "title_zh": "XRP 在一個月內下跌 19%，賣方在幣安持續佔上風",
+      "summary_zh": "XRP 價格在過去一個月大幅下滑，賣方在幣安市場中持續主導交易。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+      "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T11:46:08+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Paribu puts hot wallet theft at $13.6M as withdrawals resume\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH8YFKQQPS3K33E9T54K2P2/hand-coin-laptop-hack-crypto.jpg\" /></p><p>Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.</p>",
+      "title_zh": "Paribu 將熱錢包盜竊損失估計為 1360 萬美元，提款恢復",
+      "summary_zh": "土耳其交易所 Paribu 在恢復提款後，確認熱錢包盜竊損失達 1360 萬美元。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+      "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+      "published": "2026-12-23T11:38:12+00:00",
+      "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
+      "title_zh": "阿聯酋王室將 49% 股權贈予特朗普支持的世界自由金融",
+      "summary_zh": "阿聯酋王室決定將其在世界自由金融的49%股權贈予，這是一家與特朗普有關的公司。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+      "link": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+      "published": "2026-12-23T11:05:30+00:00",
+      "summary": "",
+      "title_zh": "比特幣交易者在 106 億美元到期臨近時堅持對沖至 35,000 美元",
+      "summary_zh": "隨著 106 億美元的期權到期，比特幣交易者選擇將對沖價格維持在 35,000 美元。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "How to survive a merry little crypto interrogation this Christmas",
+      "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T11:00:00+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"How to survive a merry little crypto interrogation this Christmas\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCJXJZ4SC8WRHWW4S0X9SH/christmas-dinner-questions-family.png\" /></p><p>Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.</p>",
+      "title_zh": "如何在這個聖誕節生存於愉快的加密審問中",
+      "summary_zh": "本文提供一些策略，幫助人們在聖誕節期間應對加密貨幣的相關詢問。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+      "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T10:44:56+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"French working group wants Paris to become a tokenized stock hub by 2030\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH3WVRMCGPMA6JBS4AXJJDK/hi-france-is-taking-steps-towards-a-cbdc-pushing-for-an-eu-token2.jpg\" /></p><p>The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.</",
+      "title_zh": "法國工作組希望巴黎在 2030 年成為代幣化股票中心",
+      "summary_zh": "法國的工作小組計劃在2030年前將巴黎打造成一個代幣化股票的中心。"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+      "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+      "published": "2026-12-23T10:43:50+00:00",
+      "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
+      "title_zh": "Zcash 和比特幣上漲，因 Anthropic 強調後量子密碼學努力",
+      "summary_zh": "隨著 Anthropic 強調其後量子密碼學的努力，Zcash 和比特幣的價格出現上漲。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T09:38:14+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin pares gains after rallying to $49K on Anthropic quantum review\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M45MNAH6T9X0V6SRTWP10EC6/bitcoin-lazer-eyes-and-bull-run-graph-6.jpg\" /></p><p>Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.</p>",
+      "title_zh": "比特幣在 Anthropic 量子評估後漲至 49,000 美元後回落",
+      "summary_zh": "比特幣在經歷一波漲勢後，因市場調整而回落至 49,000 美元。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T09:00:17+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"China takes another swing at Bitcoin mining, this time targets rig production\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAGZK0BCC3GCVVZ2WZE50ZB1/hi-china-mining-ban-1.jpg\" /></p><p>China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.</p>",
+      "title_zh": "中國再次打擊比特幣挖礦，這次目標是礦機生產",
+      "summary_zh": "中國政府針對比特幣挖礦行業發起新一輪打擊，專注於礦機的生產。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+      "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+      "published": "2026-12-23T07:31:47+00:00",
+      "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
+      "title_zh": "「不失敗的任務」：美國立法者促使金融和加密公司做好量子準備",
+      "summary_zh": "美國立法者要求金融和加密公司加強對量子技術的準備，以應對未來挑戰。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "published": "2026-12-23T06:43:02+00:00",
+      "summary": "",
+      "title_zh": "克勞德對比特幣量子防禦的評估及其發現的漏洞",
+      "summary_zh": "克勞德對比特幣的量子防禦進行了深入評估，揭示了其存在的安全漏洞。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+      "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+      "published": "2026-12-23T06:02:31+00:00",
+      "summary": "",
+      "title_zh": "以太坊的生存計畫：量子電腦的威脅對最大ETH持有者有利",
+      "summary_zh": "以太坊針對量子電腦的計畫將有利於其最大的ETH持有者，顯示出其生存策略的優勢。"
+    },
+    {
+      "source": "TheBlock",
+      "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+      "published": "2026-12-23T06:00:00+00:00",
+      "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
+      "title_zh": "Zcash、比特幣在Anthropic發佈加密研究後上漲，Circle對Variational下注3億美元",
+      "summary_zh": "在Anthropic發佈加密研究後，Zcash和比特幣價格上漲，Circle則對Variational進行了3億美元的投資。"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "published": "2026-12-23T05:21:39+00:00",
+      "summary": "",
+      "title_zh": "Zcash在加密貨幣最新反彈中表現超過比特幣，這只是故事的一半",
+      "summary_zh": "Zcash在最近的市場反彈中表現優於比特幣，但這背後還有更多的故事。"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-23T04:07:23+00:00",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Governments take services offline as AI hackers threaten Christmas\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1H2YME5WK16MEE643RQSSVQ/layoffs-fired-human-resource-hr-leaving-quit-closing-breaking-news-3.jpg\" /></p><p>Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holi",
+      "title_zh": "政府因AI黑客威脅聖誕節而將服務下線",
+      "summary_zh": "隨著AI黑客對聖誕節的威脅增加，各國政府選擇將部分服務暫時下線以保障安全。"
+    }
+  ],
+  "market": [
+    {
+      "symbol": "BTC",
+      "current_price": 47192,
+      "price_change_24h": 0.50957,
+      "volume_24h": 22634497751,
+      "high_30d": 60510.397942,
+      "low_30d": 43042.385841,
+      "rsi": 41.32,
+      "sma7": 46625.9549,
+      "sma20": 46437.141305,
+      "ema12": 46863.232851,
+      "ema26": 48959.277288,
+      "signal": "均線多頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-24T02:17:51.000Z",
+        "fetched_at": "2026-12-24T10:18:43.466532+08:00"
+      }
+    },
+    {
+      "symbol": "ETH",
+      "current_price": 1533.65,
+      "price_change_24h": 1.27692,
+      "volume_24h": 8354279923,
+      "high_30d": 1690.517869,
+      "low_30d": 1328.512179,
+      "rsi": 49.43,
+      "sma7": 1529.855014,
+      "sma20": 1461.669217,
+      "ema12": 1502.314985,
+      "ema26": 1515.60011,
+      "signal": "均線多頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-24T02:17:51.000Z",
+        "fetched_at": "2026-12-24T10:18:43.466532+08:00"
+      }
+    },
+    {
+      "symbol": "SOL",
+      "current_price": 59.16,
+      "price_change_24h": 1.16641,
+      "volume_24h": 2828190277,
+      "high_30d": 72.476169,
+      "low_30d": 54.165407,
+      "rsi": 44.4,
+      "sma7": 59.148583,
+      "sma20": 58.181111,
+      "ema12": 58.836939,
+      "ema26": 60.622445,
+      "signal": "均線多頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-24T02:17:51.000Z",
+        "fetched_at": "2026-12-24T10:18:43.466532+08:00"
+      }
+    },
+    {
+      "symbol": "BNB",
+      "current_price": 454.14,
+      "price_change_24h": 0.70343,
+      "volume_24h": 387229091,
+      "high_30d": 565.374121,
+      "low_30d": 424.764019,
+      "rsi": 41.68,
+      "sma7": 451.032673,
+      "sma20": 445.491785,
+      "ema12": 451.320521,
+      "ema26": 466.761378,
+      "signal": "均線多頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-24T02:17:51.000Z",
+        "fetched_at": "2026-12-24T10:18:43.466532+08:00"
+      }
+    },
+    {
+      "symbol": "XRP",
+      "current_price": 0.775095,
+      "price_change_24h": 1.49521,
+      "volume_24h": 1181270466,
+      "high_30d": 0.947877,
+      "low_30d": 0.732895,
+      "rsi": 41.18,
+      "sma7": 0.774814,
+      "sma20": 0.771009,
+      "ema12": 0.775228,
+      "ema26": 0.800741,
+      "signal": "均線多頭",
+      "data_quality": {
+        "source": "CoinGecko",
+        "status": "available",
+        "observed_at": "2026-12-24T02:17:51.000Z",
+        "fetched_at": "2026-12-24T10:18:43.466532+08:00"
+      }
+    }
+  ],
+  "signals": {
+    "date": "2026-12-24",
+    "fear_greed": {
+      "value": 13,
+      "classification": "Extreme Fear",
+      "timestamp": "2026-12-24T00:00:00+00:00",
+      "history": [
+        {
+          "value": 13,
+          "classification": "Extreme Fear",
+          "date": "2026-12-24"
+        },
+        {
+          "value": 10,
+          "classification": "Extreme Fear",
+          "date": "2026-12-23"
+        },
+        {
+          "value": 12,
+          "classification": "Extreme Fear",
+          "date": "2026-12-22"
+        },
+        {
+          "value": 14,
+          "classification": "Extreme Fear",
+          "date": "2026-12-21"
+        },
+        {
+          "value": 13,
+          "classification": "Extreme Fear",
+          "date": "2026-12-20"
+        },
+        {
+          "value": 12,
+          "classification": "Extreme Fear",
+          "date": "2026-12-19"
+        },
+        {
+          "value": 10,
+          "classification": "Extreme Fear",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "reddit_sentiment": {},
+    "onchain": {},
+    "data_quality": {
+      "fear_greed": {
+        "source": "Alternative.me",
+        "status": "available",
+        "observed_at": "2026-12-24T00:00:00+00:00",
+        "fetched_at": "2026-12-24T10:19:44.190148+08:00"
+      },
+      "reddit_sentiment": {
+        "source": "Reddit",
+        "status": "missing",
+        "observed_at": null,
+        "fetched_at": null
+      },
+      "onchain": {
+        "source": "CoinGecko",
+        "status": "missing",
+        "observed_at": null,
+        "fetched_at": null
+      }
+    }
+  }
+}
