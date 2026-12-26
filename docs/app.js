@@ -143,8 +143,20 @@
       var supplyRatio = onchain.btc_supply_ratio != null ? onchain.btc_supply_ratio.toFixed(1) + '%' : 'N/A';
       var activeCrypto = onchain.active_cryptocurrencies != null ? Number(onchain.active_cryptocurrencies).toLocaleString('en-US') : 'N/A';
       var domPct = onchain.btc_dominance != null ? onchain.btc_dominance : 0;
+      var hasNano = onchain.nano_supply_ratio != null || onchain.nano_volume_24h != null;
+      var nanoRatio = onchain.nano_supply_ratio != null ? onchain.nano_supply_ratio.toFixed(1) + '%' : 'N/A';
+      var nanoVolume = formatMarketCap(onchain.nano_volume_24h);
+      var nanoCirculating = onchain.nano_circulating_supply != null ? Number(onchain.nano_circulating_supply).toLocaleString('en-US') + ' XNO' : 'N/A';
+      var nanoRows = hasNano
+        ? '<div class="onchain-row"><span class="onchain-key">XNO 供給比例</span>' +
+            '<span class="onchain-val">' + nanoRatio + '</span></div>' +
+          '<div class="onchain-row"><span class="onchain-key">XNO 流通量</span>' +
+            '<span class="onchain-val">' + nanoCirculating + '</span></div>' +
+          '<div class="onchain-row"><span class="onchain-key">XNO 24h 成交量</span>' +
+            '<span class="onchain-val">' + nanoVolume + '</span></div>'
+        : '';
       cards += '<div class="signal-card">' +
-        '<div class="signal-card-title">⛓️ 鏈上資料（BTC）</div>' +
+        '<div class="signal-card-title">⛓️ 鏈上資料（' + (hasNano ? 'BTC / XNO' : 'BTC') + '）</div>' +
         '<div class="onchain-row"><span class="onchain-key">BTC 市佔率</span>' +
           '<span class="onchain-val">' + btcDom + '</span></div>' +
         '<div style="height:6px;border-radius:3px;background:#21262d;margin:0.25rem 0 0.5rem">' +
@@ -156,6 +168,7 @@
           '<span class="onchain-val">' + supplyRatio + '</span></div>' +
         '<div class="onchain-row"><span class="onchain-key">活躍幣種數量</span>' +
           '<span class="onchain-val">' + activeCrypto + '</span></div>' +
+        nanoRows +
         '</div>';
     }
 

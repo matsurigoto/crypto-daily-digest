@@ -62,6 +62,44 @@ class CollectorQualityTests(unittest.TestCase):
             report = json.loads(report_file.read_text(encoding="utf-8"))
             self.assertEqual(report["signals"]["data_quality"], signals["data_quality"])
 
+    def test_onchain_includes_nano_xno_supply_and_volume(self):
+        btc = Mock()
+        btc.json.return_value = {
+            "market_data": {
+                "circulating_supply": 19623000,
+                "max_supply": 21000000,
+                "total_volume": {"usd": 38000000000},
+            }
+        }
+        global_data = Mock()
+        global_data.json.return_value = {
+            "data": {
+                "market_cap_percentage": {"btc": 58.4},
+                "total_market_cap": {"usd": 2700000000000},
+                "active_cryptocurrencies": 13542,
+            }
+        }
+        nano = Mock()
+        nano.json.return_value = {
+            "market_data": {
+                "circulating_supply": 133248297,
+                "max_supply": 133248297,
+                "total_volume": {"usd": 61059},
+            }
+        }
+        responses = {
+            "https://api.coingecko.com/api/v3/coins/bitcoin": btc,
+            "https://api.coingecko.com/api/v3/global": global_data,
+            "https://api.coingecko.com/api/v3/coins/nano": nano,
+        }
+        with patch.object(fetch_signals.requests, "get", side_effect=lambda url, **kwargs: responses[url]), \
+                patch.object(fetch_signals.time, "sleep"):
+            onchain = fetch_signals.fetch_onchain()
+        self.assertEqual(onchain["btc_dominance"], 58.4)
+        self.assertEqual(onchain["nano_circulating_supply"], 133248297)
+        self.assertEqual(onchain["nano_supply_ratio"], 100.0)
+        self.assertEqual(onchain["nano_volume_24h"], 61059)
+
 
 if __name__ == "__main__":
     unittest.main()
