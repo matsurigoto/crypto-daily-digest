@@ -1,6 +1,6 @@
 """
 fetch_signals.py
-抓取恐懼貪婪指數、Reddit 社群情緒分析、BTC 鏈上資料，輸出 {TODAY}_signals.json。
+抓取恐懼貪婪指數、Reddit 社群情緒分析、BTC 與 XNO 鏈上資料，輸出 {TODAY}_signals.json。
 """
 import json
 import os
@@ -120,7 +120,7 @@ def fetch_reddit_sentiment() -> dict:
 
 
 def fetch_onchain() -> dict:
-    """BTC 鏈上資料（CoinGecko 免費 API）"""
+    """BTC 與 XNO 鏈上資料（CoinGecko 免費 API）"""
     try:
         resp_btc = requests.get(
             "https://api.coingecko.com/api/v3/coins/bitcoin",
@@ -142,6 +142,30 @@ def fetch_onchain() -> dict:
         resp_global.raise_for_status()
         global_data = resp_global.json().get("data", {})
 
+        # Nano (XNO)：CoinGecko id 為 "nano"，與 BTC 使用相同欄位格式
+        nano_circulating = None
+        nano_max_supply = None
+        nano_supply_ratio = None
+        nano_volume_24h = None
+        try:
+            time.sleep(12)
+            resp_nano = requests.get(
+                "https://api.coingecko.com/api/v3/coins/nano",
+                timeout=30,
+            )
+            resp_nano.raise_for_status()
+            nano = resp_nano.json()
+            nano_market_data = nano.get("market_data", {})
+            nano_circulating = nano_market_data.get("circulating_supply")
+            nano_max_supply = nano_market_data.get("max_supply")
+            nano_supply_ratio = (
+                round(nano_circulating / nano_max_supply * 100, 2)
+                if nano_circulating and nano_max_supply else None
+            )
+            nano_volume_24h = nano_market_data.get("total_volume", {}).get("usd")
+        except Exception as e:
+            print(f"警告：取得 XNO 鏈上資料失敗: {e}")
+
         return {
             "btc_dominance": round(global_data.get("market_cap_percentage", {}).get("btc", 0), 2),
             "total_market_cap_usd": global_data.get("total_market_cap", {}).get("usd"),
@@ -150,6 +174,10 @@ def fetch_onchain() -> dict:
             "btc_max_supply": max_supply,
             "btc_supply_ratio": supply_ratio,
             "btc_volume_24h": market_data.get("total_volume", {}).get("usd"),
+            "nano_circulating_supply": nano_circulating,
+            "nano_max_supply": nano_max_supply,
+            "nano_supply_ratio": nano_supply_ratio,
+            "nano_volume_24h": nano_volume_24h,
         }
     except Exception as e:
         print(f"警告：取得鏈上資料失敗: {e}")
@@ -167,7 +195,7 @@ def main():
     reddit_sentiment = fetch_reddit_sentiment()
     reddit_fetched_at = datetime.now(TZ_TPE).isoformat() if reddit_sentiment else None
 
-    print("抓取 BTC 鏈上資料 ...")
+    print("抓取 BTC 與 XNO 鏈上資料 ...")
     onchain = fetch_onchain()
     onchain_fetched_at = datetime.now(TZ_TPE).isoformat() if onchain else None
 

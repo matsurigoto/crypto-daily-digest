@@ -60,6 +60,10 @@ def build_prompt(news_data: dict, market_data: dict, signals_data: dict | None =
             total_mc_str = f"${total_mc / 1e12:.2f}T" if total_mc else "N/A"
             parts.append(f"- BTC 市佔率: {onchain.get('btc_dominance', 'N/A')}%")
             parts.append(f"- 全市場總市值: {total_mc_str}")
+            if onchain.get("nano_supply_ratio") is not None:
+                parts.append(f"- XNO 供給比例: {onchain.get('nano_supply_ratio')}%")
+            if onchain.get("nano_volume_24h") is not None:
+                parts.append(f"- XNO 24h 成交量: ${onchain.get('nano_volume_24h'):,.0f}")
         if parts:
             signals_block = "\n\n【市場情緒指標】\n" + "\n".join(parts)
 
